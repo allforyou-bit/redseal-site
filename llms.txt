@@ -1,7 +1,7 @@
 # Red Seal Exam Prep (redsealquiz.ca)
 
 > Free practice questions for Canadian skilled-trades certification exams, with a
-> full written explanation on every answer. 1,916 original multiple-choice
+> full written explanation on every answer. 1,944 original multiple-choice
 > questions across 11 trades, all readable as plain HTML, plus a free 50-question
 > mock exam PDF per trade. Independent and unofficial: not affiliated with,
 > endorsed by, or approved by the Canadian Council of Directors of Apprenticeship
@@ -42,7 +42,7 @@ practice bank is how many practice questions this site publishes for that trade.
 | 306A Plumber | 125 | 88 | 130 |
 | 313A Refrigeration & Air Conditioning Mechanic | 125 | 88 | 115 |
 | 456A Welder | 125 | 88 | 160 |
-| 308A Sheet Metal Worker | 120 | 84 | 120 |
+| 308A Sheet Metal Worker | 120 | 84 | 148 |
 | 420B Ironworker (Generalist) | 120 | 84 | 121 |
 | 309A Construction Electrician | 100 | 70 | 201 |
 | 442A Industrial Electrician | 100 | 70 | 130 |
@@ -62,7 +62,7 @@ may bring are set by your province or territory, not by Red Seal nationally.
 - [313A Refrigeration & Air Conditioning Mechanic — 115 questions](https://redsealquiz.ca/313a-all-questions.html)
 - [420B Ironworker (Generalist) — 121 questions](https://redsealquiz.ca/420b-all-questions.html)
 - [456A Welder — 160 questions](https://redsealquiz.ca/456a-all-questions.html)
-- [308A Sheet Metal Worker — 120 questions](https://redsealquiz.ca/308a-all-questions.html)
+- [308A Sheet Metal Worker — 148 questions](https://redsealquiz.ca/308a-all-questions.html)
 - [Gasfitter Class A — 110 questions](https://redsealquiz.ca/gasfitter-class-a-all-questions.html)
 
 ## What each bank covers, by topic
@@ -144,13 +144,13 @@ Safety & Tools 21 · OFC 14 · SMAW 24 · GMAW 25 · GTAW 21 · FCAW 12 · Theor
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-456a-mock-exam.html — direct file: https://redsealquiz.ca/dl/456a-free-50-question-mock-exam.pdf
 - Printable version: 160-question PDF with answer key and explanations, plus one full-length 125-question practice exam made from those questions, CA$24 — https://ko-fi.com/s/e8e2006b00
 
-### 308A Sheet Metal Worker — 120 practice questions (official exam: 120)
-Layout & Pattern Dev 20 · Sheet Metal Fabrication 24 · Welding & Joining 20 · HVAC Systems 27 · Safety & Code 15 · Tools & Equipment 14
+### 308A Sheet Metal Worker — 148 practice questions (official exam: 120)
+Layout & Pattern Dev 20 · Sheet Metal Fabrication 27 · Welding & Joining 20 · HVAC Systems 43 · Safety & Code 17 · Tools & Equipment 14 · Roofing & Cladding 7
 
 - Read the whole bank: https://redsealquiz.ca/308a-all-questions.html
 - Practise interactively: https://redsealquiz.ca/308a.html
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-308a-mock-exam.html — direct file: https://redsealquiz.ca/dl/308a-free-50-question-mock-exam.pdf
-- Printable version: 120-question PDF with answer key and explanations, plus one full-length 120-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/1320877d42
+- Printable version: 148-question PDF with answer key and explanations, plus one full-length 120-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/1320877d42
 
 ### Gasfitter (Class A) — 110 practice questions (official exam: 100)
 Appliances & Equipment 24 · Gas Supply Systems 19 · Piping Systems 16 · Venting Systems 20 · Combustion Theory 16 · Safety & Code 15
