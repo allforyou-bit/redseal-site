@@ -1,7 +1,7 @@
 # Red Seal Exam Prep (redsealquiz.ca)
 
 > Free practice questions for Canadian skilled-trades certification exams, with a
-> full written explanation on every answer. 2,070 original multiple-choice
+> full written explanation on every answer. 2,095 original multiple-choice
 > questions across 11 trades, all readable as plain HTML, plus a free 50-question
 > mock exam PDF per trade. Independent and unofficial: not affiliated with,
 > endorsed by, or approved by the Canadian Council of Directors of Apprenticeship
@@ -43,7 +43,7 @@ practice bank is how many practice questions this site publishes for that trade.
 | 313A Refrigeration & Air Conditioning Mechanic | 125 | 88 | 115 |
 | 456A Welder | 125 | 88 | 197 |
 | 308A Sheet Metal Worker | 120 | 84 | 148 |
-| 420B Ironworker (Generalist) | 120 | 84 | 121 |
+| 420B Ironworker (Generalist) | 120 | 84 | 146 |
 | 309A Construction Electrician | 100 | 70 | 201 |
 | 442A Industrial Electrician | 100 | 70 | 165 |
 | Gasfitter Class A | 100 | 70 | 110 |
@@ -60,7 +60,7 @@ may bring are set by your province or territory, not by Red Seal nationally.
 - [309A Construction Electrician — 201 questions](https://redsealquiz.ca/309a-all-questions.html)
 - [442A Industrial Electrician — 165 questions](https://redsealquiz.ca/442a-all-questions.html)
 - [313A Refrigeration & Air Conditioning Mechanic — 115 questions](https://redsealquiz.ca/313a-all-questions.html)
-- [420B Ironworker (Generalist) — 121 questions](https://redsealquiz.ca/420b-all-questions.html)
+- [420B Ironworker (Generalist) — 146 questions](https://redsealquiz.ca/420b-all-questions.html)
 - [456A Welder — 197 questions](https://redsealquiz.ca/456a-all-questions.html)
 - [308A Sheet Metal Worker — 148 questions](https://redsealquiz.ca/308a-all-questions.html)
 - [Gasfitter Class A — 110 questions](https://redsealquiz.ca/gasfitter-class-a-all-questions.html)
@@ -128,13 +128,13 @@ Refrigeration Cycle 23 · Refrigerants 25 · Components 22 · Controls & Electri
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-313a-mock-exam.html — direct file: https://redsealquiz.ca/dl/313a-free-50-question-mock-exam.pdf
 - Printable version: 115-question PDF with answer key and explanations, CA$19 — https://ko-fi.com/s/bd62e0f1ae
 
-### 420B Ironworker (Generalist) — 121 practice questions (official exam: 120)
-Structural Steel Erection 24 · Rigging & Hoisting 23 · Welding & Cutting 18 · Blueprint Reading & Layout 15 · Reinforcing Steel 18 · Safety & Fall Protection 14 · Tools & Equipment 9
+### 420B Ironworker (Generalist) — 146 practice questions (official exam: 120)
+Structural Steel Erection 33 · Rigging & Hoisting 28 · Welding & Cutting 18 · Blueprint Reading & Layout 15 · Reinforcing Steel 22 · Safety & Fall Protection 14 · Tools & Equipment 9 · Prestressing & Post-Tensioning 7
 
 - Read the whole bank: https://redsealquiz.ca/420b-all-questions.html
 - Practise interactively: https://redsealquiz.ca/420b.html
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-420b-mock-exam.html — direct file: https://redsealquiz.ca/dl/420b-free-50-question-mock-exam.pdf
-- Printable version: 121-question PDF with answer key and explanations, plus one full-length 120-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/a87e57e4db
+- Printable version: 146-question PDF with answer key and explanations, plus one full-length 120-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/a87e57e4db
 
 ### 456A Welder — 197 practice questions (official exam: 125)
 Safety & Tools 22 · OFC 14 · SMAW 24 · GMAW 30 · GTAW 21 · FCAW 12 · Theory 17 · Drawings & Layout 13 · Fit-up & Fabrication 12 · Cutting & Gouging 23 · SAW 9
