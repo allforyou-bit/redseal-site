@@ -1,7 +1,7 @@
 # Red Seal Exam Prep (redsealquiz.ca)
 
 > Free practice questions for Canadian skilled-trades certification exams, with a
-> full written explanation on every answer. 2,016 original multiple-choice
+> full written explanation on every answer. 2,070 original multiple-choice
 > questions across 11 trades, all readable as plain HTML, plus a free 50-question
 > mock exam PDF per trade. Independent and unofficial: not affiliated with,
 > endorsed by, or approved by the Canadian Council of Directors of Apprenticeship
@@ -39,7 +39,7 @@ practice bank is how many practice questions this site publishes for that trade.
 | 421A Heavy Duty Equipment Technician | 135 | 95 | 406 |
 | 310T Truck & Transport Mechanic | 135 | 95 | 225 |
 | 310S Automotive Service Technician | 125 | 88 | 198 |
-| 306A Plumber | 125 | 88 | 130 |
+| 306A Plumber | 125 | 88 | 184 |
 | 313A Refrigeration & Air Conditioning Mechanic | 125 | 88 | 115 |
 | 456A Welder | 125 | 88 | 197 |
 | 308A Sheet Metal Worker | 120 | 84 | 148 |
@@ -56,7 +56,7 @@ may bring are set by your province or territory, not by Red Seal nationally.
 - [421A Heavy Duty Equipment Technician — 406 questions](https://redsealquiz.ca/421a-all-questions.html)
 - [310T Truck & Transport Mechanic — 225 questions](https://redsealquiz.ca/310t-all-questions.html)
 - [310S Automotive Service Technician — 198 questions](https://redsealquiz.ca/310s-all-questions.html)
-- [306A Plumber — 130 questions](https://redsealquiz.ca/306a-all-questions.html)
+- [306A Plumber — 184 questions](https://redsealquiz.ca/306a-all-questions.html)
 - [309A Construction Electrician — 201 questions](https://redsealquiz.ca/309a-all-questions.html)
 - [442A Industrial Electrician — 165 questions](https://redsealquiz.ca/442a-all-questions.html)
 - [313A Refrigeration & Air Conditioning Mechanic — 115 questions](https://redsealquiz.ca/313a-all-questions.html)
@@ -96,13 +96,13 @@ Engine 37 · Brakes 32 · Electrical 48 · Suspension 29 · Transmission 26 · H
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-310s-mock-exam.html — direct file: https://redsealquiz.ca/dl/310s-free-50-question-mock-exam.pdf
 - Printable version: 198-question PDF with answer key and explanations, plus one full-length 125-question practice exam made from those questions, 43 worked calculations solved step by step and a 125-question practice exam not on the site, CA$24 — https://ko-fi.com/s/1584a81d22
 
-### 306A Plumber — 130 practice questions (official exam: 125)
-Safety & Tools 16 · DWV Systems 34 · Water Supply 25 · Gas Piping 17 · Fixtures 18 · Code & Inspection 20
+### 306A Plumber — 184 practice questions (official exam: 125)
+Safety & Tools 26 · DWV Systems 42 · Water Supply 44 · Gas Piping 17 · Fixtures 20 · Code & Inspection 21 · Hydronic Heating 10 · Specialized Systems 4
 
 - Read the whole bank: https://redsealquiz.ca/306a-all-questions.html
 - Practise interactively: https://redsealquiz.ca/306a.html
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-306a-mock-exam.html — direct file: https://redsealquiz.ca/dl/306a-free-50-question-mock-exam.pdf
-- Printable version: 130-question PDF with answer key and explanations, plus one full-length 125-question practice exam made from those questions, CA$24 — https://ko-fi.com/s/e1fa90dc7a
+- Printable version: 184-question PDF with answer key and explanations, plus one full-length 125-question practice exam made from those questions, CA$24 — https://ko-fi.com/s/e1fa90dc7a
 
 ### 309A Construction Electrician — 201 practice questions (official exam: 100)
 Electrical Theory 38 · CEC Code 82 · Motors & Controls 36 · Electrical Safety 18 · Wiring Methods 27
