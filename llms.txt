@@ -1,7 +1,7 @@
 # Red Seal Exam Prep (redsealquiz.ca)
 
 > Free practice questions for Canadian skilled-trades certification exams, with a
-> full written explanation on every answer. 2,107 original multiple-choice
+> full written explanation on every answer. 2,099 original multiple-choice
 > questions across 11 trades, all readable as plain HTML, plus a free 50-question
 > mock exam PDF per trade. Independent and unofficial: not affiliated with,
 > endorsed by, or approved by the Canadian Council of Directors of Apprenticeship
@@ -40,13 +40,13 @@ practice bank is how many practice questions this site publishes for that trade.
 | 310T Truck & Transport Mechanic | 135 | 95 | 225 |
 | 310S Automotive Service Technician | 125 | 88 | 198 |
 | 306A Plumber | 125 | 88 | 184 |
-| 313A Refrigeration & Air Conditioning Mechanic | 125 | 88 | 123 |
+| 313A Refrigeration & Air Conditioning Mechanic | 125 | 88 | 120 |
 | 456A Welder | 125 | 88 | 197 |
 | 308A Sheet Metal Worker | 120 | 84 | 148 |
 | 420B Ironworker (Generalist) | 120 | 84 | 146 |
 | 309A Construction Electrician | 100 | 70 | 201 |
 | 442A Industrial Electrician | 100 | 70 | 165 |
-| Gasfitter Class A | 100 | 70 | 114 |
+| Gasfitter Class A | 100 | 70 | 109 |
 
 Time limit is 4 hours for the trades above. Announced changes (checked October 2026): for Gasfitter Class A, red-seal.ca's exam information page now breaks the 100 questions down by the 2024 Red Seal Occupational Standard, and SkilledTradesBC set October 26, 2026 as the start date of its exams on that standard, so check with your provincial or territorial authority which exam you will write; for 308A Sheet Metal Worker, the current exam is based on the 2018 standard, and a 2026 standard has been published with exams under development (it keeps 120 questions but changes the weightings); for 309A Construction Electrician, Red Seal has published a newer standard and says exams based on it are under development; for 313A Refrigeration & Air Conditioning Mechanic, red-seal.ca still says exams on the 2024 standard are under development, but SkilledTradesBC has used them in British Columbia since June 22, 2026; for 420B Ironworker (Generalist), red-seal.ca's trade page still says exams on the 2025 standard are under development while its exam information page already gives the 120-question breakdown by that standard, and SkilledTradesBC has used exams on the 2025 standard since August 31, 2026 — so other provinces may follow on their own dates. Eligibility, scheduling and what you
 may bring are set by your province or territory, not by Red Seal nationally.
@@ -59,11 +59,11 @@ may bring are set by your province or territory, not by Red Seal nationally.
 - [306A Plumber — 184 questions](https://redsealquiz.ca/306a-all-questions.html)
 - [309A Construction Electrician — 201 questions](https://redsealquiz.ca/309a-all-questions.html)
 - [442A Industrial Electrician — 165 questions](https://redsealquiz.ca/442a-all-questions.html)
-- [313A Refrigeration & Air Conditioning Mechanic — 123 questions](https://redsealquiz.ca/313a-all-questions.html)
+- [313A Refrigeration & Air Conditioning Mechanic — 120 questions](https://redsealquiz.ca/313a-all-questions.html)
 - [420B Ironworker (Generalist) — 146 questions](https://redsealquiz.ca/420b-all-questions.html)
 - [456A Welder — 197 questions](https://redsealquiz.ca/456a-all-questions.html)
 - [308A Sheet Metal Worker — 148 questions](https://redsealquiz.ca/308a-all-questions.html)
-- [Gasfitter Class A — 114 questions](https://redsealquiz.ca/gasfitter-class-a-all-questions.html)
+- [Gasfitter Class A — 109 questions](https://redsealquiz.ca/gasfitter-class-a-all-questions.html)
 
 ## What each bank covers, by topic
 
@@ -120,13 +120,13 @@ Safety & Code 29 · Motors & Controls 36 · PLCs 22 · Instrumentation 20 · Pow
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-442a-mock-exam.html — direct file: https://redsealquiz.ca/dl/442a-free-50-question-mock-exam.pdf
 - Printable version: 165-question PDF with answer key and explanations, plus one full-length 100-question practice exam made from those questions, CA$24 — https://ko-fi.com/s/53b9fe7161
 
-### 313A Refrigeration & Air Conditioning Mechanic — 123 practice questions (official exam: 125)
-Refrigeration Cycle 27 · Refrigerants 27 · Components 22 · Controls & Electrical 24 · Troubleshooting 23
+### 313A Refrigeration & Air Conditioning Mechanic — 120 practice questions (official exam: 125)
+Refrigeration Cycle 27 · Refrigerants 25 · Components 21 · Controls & Electrical 24 · Troubleshooting 23
 
 - Read the whole bank: https://redsealquiz.ca/313a-all-questions.html
 - Practise interactively: https://redsealquiz.ca/313a.html
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-313a-mock-exam.html — direct file: https://redsealquiz.ca/dl/313a-free-50-question-mock-exam.pdf
-- Printable version: 123-question PDF with answer key and explanations, CA$19 — https://ko-fi.com/s/bd62e0f1ae
+- Printable version: 120-question PDF with answer key and explanations, CA$19 — https://ko-fi.com/s/bd62e0f1ae
 
 ### 420B Ironworker (Generalist) — 146 practice questions (official exam: 120)
 Structural Steel Erection 33 · Rigging & Hoisting 28 · Welding & Cutting 18 · Blueprint Reading & Layout 15 · Reinforcing Steel 22 · Safety & Fall Protection 14 · Tools & Equipment 9 · Prestressing & Post-Tensioning 7
@@ -152,13 +152,13 @@ Layout & Pattern Dev 20 · Sheet Metal Fabrication 27 · Welding & Joining 20 ·
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-308a-mock-exam.html — direct file: https://redsealquiz.ca/dl/308a-free-50-question-mock-exam.pdf
 - Printable version: 148-question PDF with answer key and explanations, plus one full-length 120-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/1320877d42
 
-### Gasfitter (Class A) — 114 practice questions (official exam: 100)
-Appliances & Equipment 25 · Gas Supply Systems 20 · Piping Systems 16 · Venting Systems 20 · Combustion Theory 18 · Safety & Code 15
+### Gasfitter (Class A) — 109 practice questions (official exam: 100)
+Appliances & Equipment 25 · Gas Supply Systems 20 · Piping Systems 12 · Venting Systems 20 · Combustion Theory 18 · Safety & Code 14
 
 - Read the whole bank: https://redsealquiz.ca/gasfitter-class-a-all-questions.html
 - Practise interactively: https://redsealquiz.ca/gasfitter-class-a.html
 - Free 50-question mock exam, what it covers, and the PDF (no sign-up): https://redsealquiz.ca/free-gasfitter-class-a-mock-exam.html — direct file: https://redsealquiz.ca/dl/gasfitter-class-a-free-50-question-mock-exam.pdf
-- Printable version: 114-question PDF with answer key and explanations, plus one full-length 100-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/6bdf8876ff
+- Printable version: 109-question PDF with answer key and explanations, plus one full-length 100-question practice exam made from those questions, CA$19 — https://ko-fi.com/s/6bdf8876ff
 ## Interactive practice
 
 - [All 11 trade quizzes](https://redsealquiz.ca/practice-quizzes.html)
@@ -211,7 +211,7 @@ source; exam pages link red-seal.ca.
 - [8 Common Mistakes on the Red Seal 310S Exam (And How to Avoid Them)](https://redsealquiz.ca/common-mistakes-310s-exam.html): Eight mistakes to avoid on the Red Seal 310S Automotive Service Technician exam. Each mistake comes with a specific fix.
 - [How Long to Get a 310S Red Seal? Automotive Technician Canada 2026](https://redsealquiz.ca/automotive-service-technician-310s-career-canada.html): How long to get a 310S Red Seal: usually a 4-year apprenticeship, then the 125-question exam (70% to pass). Job Bank: $20.00–$45.00/hr. Free practice.
 - [Automotive Service Technician Salary Canada 2026 | 310S](https://redsealquiz.ca/automotive-service-technician-310s-salary-canada.html): 310S wages: Job Bank lists $20.00–$45.00/hr (median $30.77) for automotive service technicians in Canada (2024-2025 data, updated November 18, 2026). Province breakdown for Red Seal Automotive Technicians. 2026.
-- [306A Plumber Exam Tips 2026 | Exam Strategy Guide](https://redsealquiz.ca/how-to-pass-red-seal-306a-exam.html): 8 study tips for the Red Seal 306A Plumber exam: the Plumbing Code, DWV sizing, venting, water supply and gas piping, with Red Seal’s official topic weighting. 130 practice Qs.
+- [306A Plumber Exam Tips 2026 | Exam Strategy Guide](https://redsealquiz.ca/how-to-pass-red-seal-306a-exam.html): 8 study tips for the Red Seal 306A Plumber exam: the Plumbing Code, DWV sizing, venting, water supply and gas piping, with Red Seal’s official topic weighting. 184 practice Qs.
 - [8 Common Mistakes on the Red Seal 306A Exam (And How to Avoid Them)](https://redsealquiz.ca/common-mistakes-306a-exam.html): Eight mistakes to avoid on the Red Seal 306A Plumber exam. Practical strategies for exam day.
 - [How to Become a Red Seal Plumber in Canada | 306A 2026](https://redsealquiz.ca/plumber-306a-career-canada.html): 306A apprenticeship hours by province (9,000 hours, approximately five years, in Ontario), median plumber wage $35/hr (Job Bank, 2024–2025). Job Bank outlook, provincial programs and Red Seal Plumber certification path. Canada 2026.
 - [Red Seal Plumber Salary Canada 2026 | 306A — $21–$49.47/hr (Job Bank 2024–25)](https://redsealquiz.ca/plumber-306a-salary-canada.html): 306A plumber wages in Canada: $21–$49.47/hr, median $35/hr (Job Bank, 2024–2025 wages). Province-by-province Job Bank figures, gas fitting and apprentice pay.
@@ -219,11 +219,11 @@ source; exam pages link red-seal.ca.
 - [8 Common Mistakes on the Red Seal 309A Exam (And How to Avoid Them)](https://redsealquiz.ca/common-mistakes-309a-exam.html): Eight mistakes to avoid on the Red Seal 309A Construction and Maintenance Electrician exam. Each mistake comes with a specific fix.
 - [How to Become a Construction Electrician in Canada | 309A](https://redsealquiz.ca/construction-electrician-309a-career-canada.html): 309A apprenticeship: 5 years, 9,000 hrs; Job Bank lists electricians at $21.47–$50.00/hr, median $37.00 (Canada, wages updated November 18, 2026). Step-by-step path to Red Seal Construction Electrician certification in Canada. 2026.
 - [Construction Electrician Salary Canada 2026 | 309A Red Seal](https://redsealquiz.ca/construction-electrician-309a-salary-canada.html): 309A construction electrician pay: Job Bank lists a $37.00/hr median for electricians in Canada ($21.47–$50.00/hr low to high, wages updated November 18, 2026). Full province breakdown.
-- [442A Industrial Electrician Exam Tips | Red Seal 2026](https://redsealquiz.ca/how-to-pass-red-seal-442a-exam.html): 8 tips for the Red Seal 442A Industrial Electrician exam. Motor control, PLCs, VFDs, instrumentation, CEC Part 1, and how Red Seal splits the 100 questions. 130 practice Qs.
+- [442A Industrial Electrician Exam Tips | Red Seal 2026](https://redsealquiz.ca/how-to-pass-red-seal-442a-exam.html): 8 tips for the Red Seal 442A Industrial Electrician exam. Motor control, PLCs, VFDs, instrumentation, CEC Part 1, and how Red Seal splits the 100 questions. 165 practice Qs.
 - [8 Common Mistakes on the Red Seal 442A Exam (And How to Avoid Them)](https://redsealquiz.ca/common-mistakes-442a-exam.html): Eight mistakes to avoid on the Red Seal 442A Industrial Electrician exam. Practical strategies for exam day.
 - [How to Become a Red Seal Industrial Electrician | 442A](https://redsealquiz.ca/industrial-electrician-442a-career-canada.html): 442A: 4–5 year apprenticeship; Job Bank lists industrial electricians at $28.00–$57.69/hr, median $43.00 (Canada, wages updated November 18, 2026). PLCs, automation, oil & gas. How it differs from 309A. Canada 2026.
 - [Red Seal Industrial Electrician Salary Canada 2026 | 442A](https://redsealquiz.ca/industrial-electrician-442a-salary-canada.html): 442A industrial electrician wages: Job Bank median $43.00/hr in Canada ($28.00–$57.69/hr low to high, wages updated November 18, 2026). Newfoundland and Labrador has the highest provincial median. Province breakdown.
-- [313A HVAC Exam Tips 2026 | Exam Strategy Guide](https://redsealquiz.ca/how-to-pass-red-seal-313a-exam.html): 8 study tips for the Red Seal 313A HVAC exam. Refrigerant cycles, superheat, subcooling, controls — know how the exam is weighted and walk in ready. 123 practice Qs.
+- [313A HVAC Exam Tips 2026 | Exam Strategy Guide](https://redsealquiz.ca/how-to-pass-red-seal-313a-exam.html): 8 study tips for the Red Seal 313A HVAC exam. Refrigerant cycles, superheat, subcooling, controls — know how the exam is weighted and walk in ready. 120 practice Qs.
 - [7 Common Mistakes on the Red Seal 313A Exam (And How to Avoid Them)](https://redsealquiz.ca/common-mistakes-313a-exam.html): Seven mistakes to avoid on the Red Seal 313A Refrigeration and Air Conditioning Systems Mechanic exam. Each mistake comes with a specific fix.
 - [How to Become a Refrigeration & AC Mechanic in Canada | 313A](https://redsealquiz.ca/hvac-refrigeration-mechanic-313a-career-canada.html): 313A apprenticeship hours by province (9,000 hours, approximately five years, in Ontario), $22.00–$55.00/hr Job Bank range (2024–25). Refrigerant handling certificates, provincial programs, and Red Seal certification path. Career outlook 2026.
 - [HVAC & Refrigeration Mechanic Salary Canada 2026 | 313A](https://redsealquiz.ca/hvac-refrigeration-mechanic-313a-salary-canada.html): 313A wages: Job Bank lists $22.00–$55.00/hr for refrigeration and AC mechanics in Canada (median $36.50, 2024–25 data). Compare provinces and apprentice pay.
