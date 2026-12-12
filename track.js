@@ -12,7 +12,9 @@
      quiz_resumed       a returning visitor landed on a quiz with saved progress
      quiz_cta           hero "start practising" button, the hero's mock-exam
                         link, salary/career quiz links, the practice-quizzes
-                        trade buttons (placement pq_pick, 2026-11-16)
+                        trade buttons (placement pq_pick, 2026-11-16), the
+                        home page links (placement = their data-cta, home_*,
+                        2026-12-12)
      offer_view         a priced offer was at least half on screen for 1 second
                         (once per placement per page view)
      offer_visible      the same, and nothing was painted over it: for 1 second
@@ -267,8 +269,19 @@
        practice-quizzes hero. Before it, a phone visitor's first quiz button sat
        4.4 screens down. The trade comes from the quiz page the link points at,
        as with career_bridge. */
+    /* Home page links (2026-12-12). The v3 hero (2026-11-25) tagged five
+       internal links - home_hero_start (Take a free quiz), home_hero_sims,
+       home_ticket_more (the ticket card's link to that trade's quiz),
+       home_resume_review (welcome-back missed-question link) and home_sims
+       (simulator cards) - but no branch sent them, so the 12/09 hero readout
+       could not measure whether the home page sends anyone onward. Same event
+       and shape as pq_pick; the placement is the data-cta. A home_sims or
+       home_hero_sims click is a move to a simulator, not to a quiz - read it
+       by placement. */
     var cta = a.getAttribute("data-cta") || "";
-    if (cta === "career_bridge" || cta === "career_quiz" || cta === "pq_pick") {
+    if (cta === "career_bridge" || cta === "career_quiz" || cta === "pq_pick" ||
+        cta === "home_hero_start" || cta === "home_hero_sims" || cta === "home_ticket_more" ||
+        cta === "home_resume_review" || cta === "home_sims") {
       send("quiz_cta", { trade: tradeFromPath(href), placement: cta, source_page: page });
       return;
     }
