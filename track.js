@@ -286,6 +286,20 @@
       return;
     }
 
+    /* Quiz-page links (2026-12-17). The quiz pages tag three internal links
+       that no branch sent: hero_review (the hero's "review missed questions"
+       link, ?review=1, shown only to a returning studier; 11 pages),
+       hero_sims (the hero's jump to the page's simulator box, #sims; 6 pages)
+       and sim_box (each simulator card in that box; 14 links). Same gap as
+       the home links fixed on 2026-12-12. The link points at the same page or
+       at a simulator, so the trade comes from the quiz page itself. A
+       hero_sims or sim_box click is a move toward a simulator, not into the
+       quiz - read it by placement. */
+    if (cta === "hero_review" || cta === "hero_sims" || cta === "sim_box") {
+      send("quiz_cta", { trade: tradeFromPath(page), placement: cta, source_page: page });
+      return;
+    }
+
     if (/\.pdf($|\?)/i.test(href)) {
       send("generate_lead", {
         trade: tradeFromPath(href) !== "unknown" ? tradeFromPath(href) : tradeFromPath(page),
