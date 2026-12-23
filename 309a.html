@@ -438,7 +438,7 @@ function reportQuestion(){
 <div style="background:linear-gradient(135deg,#1a3a5c,#2d6a9f);border-radius:16px;padding:30px 24px;color:white;position:relative;overflow:hidden;max-width:900px;margin:0 auto 32px">
   <p style="font-size:.7rem;font-weight:800;color:#f0a500;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;text-align:center">&#128218; COMPLETE QUESTION BANK</p>
   <h3 style="font-size:1.25rem;font-weight:700;margin-bottom:12px;text-align:center">All 201 309A questions in one printable PDF</h3>
-  <p style="font-size:.9rem;opacity:.9;margin:0 auto 18px;max-width:560px;line-height:1.7;text-align:center">Everything on this page in a file you can study offline &mdash; on the truck, in the lunchroom, on a plane. No account, no subscription.</p>
+  <p style="font-size:.9rem;opacity:.9;margin:0 auto 18px;max-width:560px;line-height:1.7;text-align:center">Everything on this page, plus a 100-question practice exam that is not on it, in a file you can study offline &mdash; on the truck, in the lunchroom, on a plane. No account, no subscription.</p>
   <ul style="list-style:none;padding:0;margin:0 auto 20px;max-width:520px;font-size:.88rem;line-height:1.65">
     <li style="padding:6px 0 6px 26px;position:relative"><span style="position:absolute;left:0;color:#f0a500;font-weight:800">&#10003;</span>Built in five parts so you can actually test yourself &mdash; questions first with no answers shown, then a quick answer key, then the full explanations, then a full-length 100-question practice exam made from those same questions, then a 100-question practice exam not on the site</li>
     <li style="padding:6px 0 6px 26px;position:relative"><span style="position:absolute;left:0;color:#f0a500;font-weight:800">&#10003;</span>A written explanation on every answer, plus a one-line key concept for night-before review</li>
@@ -446,7 +446,7 @@ function reportQuestion(){
   </ul>
   <div style="text-align:center">
     <a data-cta="quiz_page_offer" href="https://ko-fi.com/s/8ea5d0cd61" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;background:#f0a500;color:#1a3a5c;padding:13px 28px;border-radius:8px;font-weight:800;text-decoration:none;font-size:.95rem">Get the 309A Question Bank &mdash; CA$29 &rarr;</a>
-    <p style="font-size:.75rem;opacity:.7;margin:12px 0 0">Instant download &middot; Priced in Canadian dollars &middot; Independent, unofficial study resource &middot; No guarantee of results</p>
+    <p style="font-size:.75rem;opacity:.7;margin:12px 0 0">Instant download &middot; Priced in Canadian dollars &middot; 7-day money-back guarantee &middot; Independent, unofficial study resource &middot; No guarantee of results</p>
   </div>
 </div>
 <!-- INSTRUCTOR SHARE -->
@@ -2021,7 +2021,7 @@ function showMockResults() {
       <div style="color:#646f70;font-size:.88rem">${correct} / ${total} correct &nbsp;·&nbsp; ${mins || '<1'} min</div>
       ${isNewBest&&pct>0?'<div style="background:#fff8e1;border:1px solid #f0a500;border-radius:8px;padding:8px 14px;margin-top:10px;font-size:.85rem;color:#8e5c0a">🌟 New Personal Best!</div>':''}
     </div>
-    ${PRODUCT_URL_309A?`<div style="background:#fef6e7;border:2px solid #f0a500;border-radius:10px;padding:14px 16px;margin:14px 16px 4px;text-align:center"><div style="font-weight:800;color:#1a3a5c;margin-bottom:4px">Practise all 201 309A questions on paper</div><div style="font-size:.85rem;color:#646f70;margin-bottom:10px">The complete printable bank with every answer explained (210 pages), plus the 44-page Exam Revision Notes. Instant download.</div><a data-cta="mock_result" href="${PRODUCT_URL_309A}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#b91c1c;color:#fff;padding:10px 22px;border-radius:8px;font-weight:800;text-decoration:none;font-size:.9rem">Get the 309A bank &mdash; CA$29 &rarr;</a><div style="font-size:.78rem;color:#646f70;margin-top:8px">Pay by card, Apple Pay, Google Pay or PayPal &mdash; no account needed. 7-day money-back guarantee.</div></div>`:''}
+    ${PRODUCT_URL_309A?`<div style="background:#fef6e7;border:2px solid #f0a500;border-radius:10px;padding:14px 16px;margin:14px 16px 4px;text-align:center"><div style="font-weight:800;color:#1a3a5c;margin-bottom:4px">Practise all 201 309A questions on paper</div><div style="font-size:.85rem;color:#646f70;margin-bottom:10px">The complete printable bank with every answer explained (210 pages), a 100-question practice exam not on this site, and the 44-page Exam Revision Notes. Instant download.</div><a data-cta="mock_result" href="${PRODUCT_URL_309A}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#b91c1c;color:#fff;padding:10px 22px;border-radius:8px;font-weight:800;text-decoration:none;font-size:.9rem">Get the 309A bank &mdash; CA$29 &rarr;</a><div style="font-size:.78rem;color:#646f70;margin-top:8px">Pay by card, Apple Pay, Google Pay or PayPal &mdash; no account needed. 7-day money-back guarantee.</div></div>`:''}
     <div style="padding:0 16px">
       <table style="width:100%;border-collapse:collapse;font-size:.88rem;margin-bottom:8px">
         <tr style="background:#f4f7fb"><th style="padding:8px 12px;text-align:left">Topic</th><th style="padding:8px 12px">Score</th><th style="padding:8px 12px">%</th></tr>
@@ -2546,15 +2546,15 @@ function fcMarkAgain(){fcNav(1);}
     el.innerHTML =
       '<div style="font-weight:800;color:#1a3a5c">Want these ' + n + ' questions offline?</div>' +
       '<div style="font-size:.88rem;color:#646f70;margin-top:4px">The ' + NAME +
-        ' Complete Question Bank is the same ' + n + ' questions with full explanations' +
-        ' in one printable PDF &mdash; study without a signal.</div>' +
+        ' Complete Question Bank has these ' + n + ' questions with full explanations,' +
+        ' plus a 100-question practice exam that is not on this site, in one printable PDF.</div>' +
       '<a data-cta="practice_offer" href="' + SHOP + '" target="_blank" rel="noopener" ' +
         'style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;' +
         'background:#b91c1c;color:#fff;padding:11px 24px;border-radius:8px;font-weight:800;' +
         'text-decoration:none;font-size:.92rem;margin-top:9px">Get the ' + NAME +
         ' Question Bank &mdash; ' + PRICE + ' &rarr;</a>' +
-      '<div style="font-size:.78rem;color:#646f70;margin-top:8px">Pay by card or PayPal &mdash;' +
-        ' card payment usually works without a PayPal account.</div>' +
+      '<div style="font-size:.78rem;color:#646f70;margin-top:8px">Pay by card, Apple Pay, Google Pay or PayPal &mdash;' +
+        ' no account needed. 7-day money-back guarantee.</div>' +
       '<div style="font-size:.78rem;color:#646f70;margin-top:4px">The online quiz on this page' +
         ' stays free.</div>';
     /* Chrome keeps the focused element still when content grows above it
