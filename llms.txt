@@ -264,7 +264,7 @@ source; exam pages link red-seal.ca.
   block-release training) may be able to get EI regular benefits while they attend: a new 16-digit reference code for
   each block, an online application that can be made as early as 7 days before the last day of work, one waiting week
   per apprenticeship program, benefits ending on the last day of the course for those on leave, and for most people 55%
-  of average insurable weekly earnings up to $729 a week (as of January 1, 2026). The $400-a-week Apprenticeship
+  of average insurable weekly earnings up to $749 a week for claims beginning on or after December 27, 2026 ($729 for claims that began earlier in 2026). The $400-a-week Apprenticeship
   Training Grant for eligible weeks of mandatory in-class training starting on or after January 3, 2027 is announced,
   not in effect; ESDC says it launches in spring 2027 and will be paid by leveraging the EI application process. Independent guide; the canada.ca pages are the authority.
 - [Canada Apprentice Loan, checked against the official pages](https://redsealquiz.ca/canada-apprentice-loan.html):
