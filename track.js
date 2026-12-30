@@ -38,6 +38,9 @@
                         or key); placement = the mode in use, trade = 421a
      mode_change        the visitor switched mode; placement = explore, operate
                         or diagnose, trade = 421a
+     scenario_start     the first press on a scenario (or drill, or scene) button in a
+                        page view; placement = the mode's name, diagnose or fault
+                        (added 2026-12-30)
      fault_solved       a Find the fault scenario solved, once per scenario per
                         page view; placement = sim_<fault id>, trade = 421a
    The offer card shown after a solve is a static data-cta="sim_result" link,

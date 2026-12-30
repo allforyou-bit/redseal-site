@@ -269,18 +269,21 @@
     var end = byId("sim-end");
     if (!end || typeof root.IntersectionObserver !== "function") return;
     app.classList.add("sim-dockable");
+    function dockOn() { flag(app, "sim-dockon", end.getBoundingClientRect().top >= root.innerHeight); }
     var io = new root.IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.target === app) flag(app, "sim-away", !e.isIntersecting); });
       /* on while the end of the simulator is still below the screen, so only the simulator is ever under it.
          Read from the live position: a long jump can carry the 1 px end mark right past the screen, and then
          only the entry for the whole simulator fires. */
-      flag(app, "sim-dockon", end.getBoundingClientRect().top >= root.innerHeight);
+      dockOn();
       dockClear();
     });
     io.observe(end);
     io.observe(app);
     dockClear();
     root.addEventListener("resize", dockClear);
+    /* a pick makes the page longer: raise the dock with the press, not an observer turn later */
+    app.addEventListener("click", dockOn);
     doc.addEventListener("click", function () { root.setTimeout(dockClear, 0); });
   }
 
@@ -637,6 +640,25 @@
   }
 
   /* ---------- modes, motion, first use ---------- */
+  var scenOpened = false;
+  /* On a phone the scenario buttons sit below the drawing, so opening this mode seemed to do nothing but
+     ask for a scenario: bring the list into view while none is picked (other modes hide the list, so
+     they never scroll). The bottom 200px of a narrow screen belong to the dock. */
+  function showScen() {
+    var s = byId("dg-scen"), narrow = root.innerWidth < 900, r;
+    if (!s || !s.scrollIntoView || s.querySelector("[aria-pressed=\"true\"]")) return;
+    r = s.getBoundingClientRect();
+    if (!r.height || (r.top >= 0 && r.bottom <= root.innerHeight - (narrow ? 200 : 0))) return;
+    s.scrollIntoView({ block: "center" });
+  }
+  /* one event per page load: did the visitor open any scenario at all */
+  function scenStart(ev) {
+    var s = byId("dg-scen"), b = closest(ev.target, "button");
+    if (scenOpened || !s || !b || !s.contains(b)) return;
+    scenOpened = true;
+    ga("scenario_start", { placement: mode, trade: TRADE });
+  }
+
   function setMode(m, user) {
     if (MODES.indexOf(m) < 0) return;
     mode = m;
@@ -654,7 +676,10 @@
       paintPlainPorts();
       kick();
     }
-    if (user) ga("mode_change", { placement: m, trade: TRADE });
+    if (user) {
+      ga("mode_change", { placement: m, trade: TRADE });
+      if (m === "diagnose") showScen();
+    }
   }
 
   function showMotion() {
@@ -706,6 +731,7 @@
       activate(g);
     });
     app.addEventListener("click", firstUse, true);
+    app.addEventListener("click", scenStart, true);
     app.addEventListener("input", firstUse, true);
     app.addEventListener("keydown", function (ev) {
       if (/^(Enter| |Spacebar|ArrowLeft|ArrowRight|ArrowUp|ArrowDown|Home|End|PageUp|PageDown)$/.test(ev.key)) firstUse();

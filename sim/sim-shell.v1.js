@@ -152,7 +152,7 @@
     var modes = (cfg.modes || []).slice(), DG = cfg.scenarioMode || "diagnose", trade = cfg.trade || "multi";
     var scens = cfg.scenarios || [], targets = cfg.targets || "[data-info]", seed = pageSeed();
     var FN = N.faults || {}, SY = N.symptoms || {};
-    var mode = has(cfg, "start") ? cfg.start : modes[0], reduce = false, paused = false, started = false;
+    var mode = has(cfg, "start") ? cfg.start : modes[0], reduce = false, paused = false, started = false, scenOpened = false;
     var el = {}, svg = null, dg = { sc: null, done: false, solved: {}, num: {} };
 
     /* ---------- markup ---------- */
@@ -418,17 +418,38 @@
       var end = byId("sim-end");
       if (!end || typeof root.IntersectionObserver !== "function") return;
       app.classList.add("sim-dockable");
+      function dockOn() { flag(app, "sim-dockon", end.getBoundingClientRect().top >= root.innerHeight); }
       var io = new root.IntersectionObserver(function (es) {
         es.forEach(function (e) { if (e.target === app) flag(app, "sim-away", !e.isIntersecting); });
         /* on while the end of the simulator is still below the screen, read from the live position */
-        flag(app, "sim-dockon", end.getBoundingClientRect().top >= root.innerHeight);
+        dockOn();
         dockClear();
       });
       io.observe(end);
       io.observe(app);
       dockClear();
       root.addEventListener("resize", dockClear);
+      /* a pick makes the page longer: raise the dock with the press, not an observer turn later */
+      app.addEventListener("click", dockOn);
       doc.addEventListener("click", function () { root.setTimeout(dockClear, 0); });
+    }
+
+    /* On a phone the scenario buttons sit below the drawing, so opening this mode seemed to do nothing but
+       ask for a scenario: bring the list into view while none is picked (other modes hide the list, so
+       they never scroll). The bottom 200px of a narrow screen belong to the dock. */
+    function showScen() {
+      var s = byId("dg-scen"), narrow = root.innerWidth < 900, r;
+      if (!s || !s.scrollIntoView || s.querySelector("[aria-pressed=\"true\"]")) return;
+      r = s.getBoundingClientRect();
+      if (!r.height || (r.top >= 0 && r.bottom <= root.innerHeight - (narrow ? 200 : 0))) return;
+      s.scrollIntoView({ block: "center" });
+    }
+    /* one event per page load: did the visitor open any scenario at all */
+    function scenStart(ev) {
+      var s = byId("dg-scen"), b = closest(ev.target, "button");
+      if (scenOpened || !s || !b || !s.contains(b)) return;
+      scenOpened = true;
+      ga("scenario_start", { placement: mode, trade: trade });
     }
 
     /* ---------- modes, motion, first use ---------- */
@@ -442,7 +463,10 @@
       if (H.mode) H.mode(m);
       setRoles();
       if (m === DG && !dg.sc) say(U.pick, []);
-      if (user) ga("mode_change", { placement: m, trade: trade });
+      if (user) {
+        ga("mode_change", { placement: m, trade: trade });
+        showScen();
+      }
     }
 
     function showMotion() {
@@ -489,6 +513,7 @@
         activate(g);
       });
       app.addEventListener("click", firstUse, true);
+      app.addEventListener("click", scenStart, true);
       app.addEventListener("input", firstUse, true);
       app.addEventListener("keydown", function (ev) { if (KEYS.test(ev.key)) firstUse(); }, true);
       if (el.scen) bindScenarios();
