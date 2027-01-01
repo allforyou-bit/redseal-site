@@ -33,6 +33,9 @@
    trade = multi, fault_solved placement = sim_<drill cause>; the refrigeration
    cycle simulator by sim/sim-shell.v1.js and sim/rfc-render.v1.js, public
    2026-11-27, trade = multi, fault_solved placement = sim_<scene id>).
+   The three measuring tool pages (sim/msr.v1.js, public 2027-01-01, trade =
+   multi) send sim_start, mode_change (explore or practice) and
+   practice_finished (a set of 10 done; placement = the scale).
    Registered parameters only:
      sim_start          first use of the simulator in a page view (click, input
                         or key); placement = the mode in use, trade = 421a

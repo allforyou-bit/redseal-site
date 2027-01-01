@@ -170,6 +170,9 @@ Appliances & Equipment 25 · Gas Supply Systems 20 · Piping Systems 12 · Venti
 - [Planetary gear set simulator for 421A and 310S: drive, hold and lock the members of an example planetary gear set, see the ratio and torque, then find a slipping band or clutch](https://redsealquiz.ca/planetary-gear-set-simulator.html)
 - [Multimeter practice simulator for 421A, 309A and 442A: set the dial and jacks of an example meter on a 12 V lamp circuit, measure volts, amps and ohms, and see what each mistake does](https://redsealquiz.ca/multimeter-practice-simulator.html)
 - [Refrigeration cycle simulator for 313A: change the charge and entering air temperatures on an example system with a fixed orifice or a TXV, read superheat and subcooling, then find the fault](https://redsealquiz.ca/refrigeration-cycle-simulator.html)
+- [Tape measure practice for all trades: read a tape in inches to 1/16 or in millimetres, with sets of 10 readings a class can share or print](https://redsealquiz.ca/tape-measure-practice.html)
+- [Micrometer simulator: read an example inch (0.001 in) or metric (0.01 mm) micrometer step by step, with practice sets and printable worksheets](https://redsealquiz.ca/micrometer-simulator.html)
+- [Vernier caliper simulator: read 0.05 mm, 0.02 mm and 0.001 in scales with a magnifier, with practice sets and printable worksheets](https://redsealquiz.ca/vernier-caliper-simulator.html)
 
 ## The printable version, for completeness
 
