@@ -36,6 +36,9 @@
    The three measuring tool pages (sim/msr.v1.js, public 2027-01-01, trade =
    multi) send sim_start, mode_change (explore or practice) and
    practice_finished (a set of 10 done; placement = the scale).
+   The 3-way switch page (sim/sw3.v1.js, public 2027-01-01, trade = multi)
+   sends the same three (see, wire, fault or practice; practice_finished
+   placement = wire, fault or set).
    Registered parameters only:
      sim_start          first use of the simulator in a page view (click, input
                         or key); placement = the mode in use, trade = 421a
