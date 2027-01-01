@@ -39,6 +39,10 @@
    The 3-way switch page (sim/sw3.v1.js, public 2027-01-01, trade = multi)
    sends the same three (see, wire, fault or practice; practice_finished
    placement = wire, fault or set).
+   The welding symbols page (/welding-symbols-practice.html, sim/weld.v1.js,
+   public 2027-01-01, trade = multi) sends sim_start and mode_change (build,
+   write or practice), practice_finished (write or set) and file_save
+   (symbol or chart).
    Registered parameters only:
      sim_start          first use of the simulator in a page view (click, input
                         or key); placement = the mode in use, trade = 421a
